@@ -1,0 +1,72 @@
+{
+  "version": "3.0",
+  "base_url": "https://voltage-emma-roles-harper.trycloudflare.com",
+  "catalog": "/DEMO/erpl/cases.json",
+  "health": {
+    "method": "GET",
+    "path": "/benchmark/health"
+  },
+  "submit": {
+    "method": "POST",
+    "path": "/benchmark/jobs",
+    "content_type": "application/json",
+    "body": {
+      "benchmark": "hle",
+      "question": "Paste the complete original question here."
+    },
+    "allowed_ids": [
+      "se-agent",
+      "localization",
+      "hle-ecology",
+      "hle-mathematics",
+      "hle-computer-science",
+      "hle-linguistics",
+      "hle-trivia",
+      "hle-physics",
+      "idea2plan-table12-1",
+      "idea2plan-table12-3",
+      "scope-case-1",
+      "scope-case-2",
+      "scope-case-3"
+    ],
+    "alternate_body": {
+      "case_id": "hle-physics"
+    },
+    "benchmarks": [
+      "hle",
+      "scope",
+      "idea2plan"
+    ],
+    "max_question_chars": 10000
+  },
+  "poll": {
+    "method": "GET",
+    "path": "/benchmark/jobs/{id}",
+    "states": [
+      "running",
+      "complete",
+      "failed"
+    ],
+    "classification": "returned during running",
+    "result": "fresh run, not a recorded example",
+    "progress": "classification, actual arm states, elapsed seconds, final outputs"
+  },
+  "limits": {
+    "concurrency": 1,
+    "daily_runs": 4
+  },
+  "note": "Text submission is supported for all three selected benchmark sources. Public samples may be loaded, but pasted text is authoritative. Official answer keys and full benchmark dataset access are not included.",
+  "classification": {
+    "types": [
+      "KNOWLEDGE",
+      "IWS",
+      "ISC"
+    ],
+    "knowledge_status": [
+      "READY",
+      "REQUIRED"
+    ],
+    "comparison_eligible": "Only IWS or ISC with READY knowledge status",
+    "knowledge_required": "No comparison arms executed; missing knowledge returned. No automatic source retrieval."
+  }
+}
