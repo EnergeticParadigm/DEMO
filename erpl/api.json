@@ -1,10 +1,15 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "base_url": "https://voltage-emma-roles-harper.trycloudflare.com",
   "catalog": "/DEMO/erpl/cases.json",
   "health": {
     "method": "GET",
-    "path": "/benchmark/health"
+    "path": "/benchmark/health",
+    "fields": [
+      "busy",
+      "daily_limit",
+      "daily_remaining"
+    ]
   },
   "submit": {
     "method": "POST",
@@ -53,7 +58,8 @@
   },
   "limits": {
     "concurrency": 1,
-    "daily_runs": 4
+    "daily_runs": 24,
+    "window": "UTC calendar day; admitted requests persist across restart"
   },
   "note": "Text submission is supported for all three selected benchmark sources. Public samples may be loaded, but pasted text is authoritative. Official answer keys and full benchmark dataset access are not included.",
   "classification": {
@@ -71,8 +77,14 @@
   },
   "automatic_structuring": {
     "after_submission": true,
-    "deterministic_supported_scope": "Explicit normalized primary and held-out candidate/baseline score pairs with directional threshold.",
+    "deterministic_supported_scope": "Explicit normalized primary and held-out score pairs with absolute inclusive directional threshold; group-first, role-first and question-first controlled English; ambiguous pronouns rejected.",
     "other_tasks": "Model-assisted source-bound extraction; independent execution not implied.",
     "progress_field": "input_structure"
+  },
+  "independent_grading": {
+    "numerical_proposition": "YES/NO",
+    "scientific_evidence": "Separate tri-state policy; not the numerical answer",
+    "reference": "Separate raw-text lexical rational oracle frozen before execution; all five arms graded; unavailable reference not graded",
+    "other_tasks": "No independent correctness claim"
   }
 }
