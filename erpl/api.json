@@ -1,5 +1,5 @@
 {
-  "version": "4.2",
+  "version": "4.3",
   "base_url": "https://erpl-api.energeticparadigm.org",
   "catalog": "/DEMO/erpl/cases.json",
   "health": {
@@ -96,5 +96,14 @@
     "raw_model_grade": "preserved separately",
     "retries": 0,
     "resource_accounting": "actual generation prompt/output tokens, calls, elapsed and shared native time; not full hardware energy or total system costs"
+  },
+  "typed_execution": {
+    "domains": [
+      "max_flow",
+      "blocked_factorial"
+    ],
+    "admission": "bounded full-input grammars; no claim of arbitrary-language coverage",
+    "verification": "independent graph certificate or resource/estimability constraints",
+    "unregistered": "no probability-based method selection; no qualitative numerical scores"
   }
 }
