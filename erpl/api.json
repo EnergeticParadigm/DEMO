@@ -1,6 +1,6 @@
 {
-  "version": "4.1",
-  "base_url": "https://voltage-emma-roles-harper.trycloudflare.com",
+  "version": "4.2",
+  "base_url": "https://erpl-api.energeticparadigm.org",
   "catalog": "/DEMO/erpl/cases.json",
   "health": {
     "method": "GET",
@@ -59,7 +59,9 @@
   "limits": {
     "concurrency": 1,
     "daily_runs": 24,
-    "window": "UTC calendar day; admitted requests persist across restart"
+    "window": "UTC calendar day; admitted requests persist across restart",
+    "reserved_daily_runs": 8,
+    "reserved_access": "Optional private access_code in submission body; separate daily pool; same single execution slot"
   },
   "note": "Text submission is supported for all three selected benchmark sources. Public samples may be loaded, but pasted text is authoritative. Official answer keys and full benchmark dataset access are not included.",
   "classification": {
@@ -85,6 +87,14 @@
     "numerical_proposition": "YES/NO",
     "scientific_evidence": "Separate tri-state policy; not the numerical answer",
     "reference": "Separate raw-text lexical rational oracle frozen before execution; all five arms graded; unavailable reference not graded",
-    "other_tasks": "No independent correctness claim"
+    "other_tasks": "No independent correctness claim",
+    "output_contract": "Exactly one bare JSON object with decision, primary_margin, heldout_margin; duplicate, extra, malformed fields or text rejected"
+  },
+  "output_governance": {
+    "scope": "deterministic supplied-score comparisons only",
+    "augmented_arms": "accept valid model output only if it exactly matches native result; otherwise explicit native fallback",
+    "raw_model_grade": "preserved separately",
+    "retries": 0,
+    "resource_accounting": "actual generation prompt/output tokens, calls, elapsed and shared native time; not full hardware energy or total system costs"
   }
 }
