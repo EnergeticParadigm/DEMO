@@ -1,5 +1,5 @@
 {
-  "version": "4.3",
+  "version": "4.4",
   "base_url": "https://erpl-api.energeticparadigm.org",
   "catalog": "/DEMO/erpl/cases.json",
   "health": {
@@ -75,7 +75,8 @@
       "REQUIRED"
     ],
     "comparison_eligible": "Only IWS or ISC with READY knowledge status",
-    "knowledge_required": "No comparison arms executed; missing knowledge returned. No automatic source retrieval."
+    "knowledge_required": "No comparison arms executed; missing knowledge returned. No automatic source retrieval.",
+    "constraint_blocked": "No solver or model comparison; raw restriction and supported-family conflict recorded."
   },
   "automatic_structuring": {
     "after_submission": true,
@@ -102,8 +103,9 @@
       "max_flow",
       "blocked_factorial"
     ],
-    "admission": "bounded full-input grammars; no claim of arbitrary-language coverage",
+    "admission": "Controlled grammar, source-bound hard limits, independent original-input reconciliation. Unknown recognized-domain restrictions block; conflicts apply only to supported design family.",
     "verification": "independent graph certificate or resource/estimability constraints",
-    "unregistered": "no probability-based method selection; no qualitative numerical scores"
+    "unregistered": "no probability-based method selection; no qualitative numerical scores",
+    "solver_control": "Same conventional algorithm on identical typed inputs without admission wrapper; no architecture superiority claim"
   }
 }
