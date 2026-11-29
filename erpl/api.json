@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "4.0",
   "base_url": "https://voltage-emma-roles-harper.trycloudflare.com",
   "catalog": "/DEMO/erpl/cases.json",
   "health": {
@@ -68,5 +68,11 @@
     ],
     "comparison_eligible": "Only IWS or ISC with READY knowledge status",
     "knowledge_required": "No comparison arms executed; missing knowledge returned. No automatic source retrieval."
+  },
+  "automatic_structuring": {
+    "after_submission": true,
+    "deterministic_supported_scope": "Explicit normalized primary and held-out candidate/baseline score pairs with directional threshold.",
+    "other_tasks": "Model-assisted source-bound extraction; independent execution not implied.",
+    "progress_field": "input_structure"
   }
 }
