@@ -1,0 +1,87 @@
+{
+  "schema": "ERPLP_RLOM_DOSSIER_1",
+  "research_id": "",
+  "question": "",
+  "candidate_claim": "",
+  "proposed_increment": "",
+  "falsifier": "",
+  "mechanism": {
+    "state": "",
+    "information": "",
+    "transition": "",
+    "intervention": "",
+    "decision": "",
+    "failure_regime": ""
+  },
+  "search_scope": {
+    "disciplines": [],
+    "coverage_rationale": "",
+    "inclusion_rules": "",
+    "exclusion_rules": "",
+    "stopping_rationale": ""
+  },
+  "search_runs": [
+    {
+      "platform": "",
+      "query": "",
+      "filters": "",
+      "searched_utc": "",
+      "mode": "mechanism",
+      "returned": null,
+      "screened": null,
+      "included": null,
+      "count_gap_reason": ""
+    }
+  ],
+  "prior_works": [
+    {
+      "id": "",
+      "title": "",
+      "url_or_identifier": "",
+      "version": "",
+      "claim_relevance": "",
+      "mechanism_assessment": "",
+      "status": "UNRESOLVED",
+      "primary_passage_locator": "",
+      "verified_utc": ""
+    }
+  ],
+  "citation_chains": {
+    "backward": {
+      "checked_links": [],
+      "zero_links_justification": ""
+    },
+    "forward": {
+      "checked_links": [],
+      "zero_links_justification": ""
+    }
+  },
+  "mechanism_comparison": {
+    "nearest_ancestors": [
+      {
+        "work_id": "",
+        "classification": "PARTIALLY_DONE",
+        "same_mechanism": "",
+        "actual_difference": "",
+        "strongest_existing_evidence": ""
+      }
+    ],
+    "strongest_alternative_id": "",
+    "decisive_comparison": ""
+  },
+  "access_gaps": [],
+  "residual_uncertainty": [],
+  "reuse_assets": [],
+  "search_cutoff_utc": "",
+  "author_id": "",
+  "screening_records": [
+    {
+      "run_index": 0,
+      "hit_id": "",
+      "title": "",
+      "decision": "UNRESOLVED",
+      "disposition_reason": "",
+      "linked_work_id": null
+    }
+  ]
+}

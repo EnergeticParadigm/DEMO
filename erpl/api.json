@@ -1,5 +1,5 @@
 {
-  "version": "4.4",
+  "version": "4.5",
   "base_url": "https://erpl-api.energeticparadigm.org",
   "catalog": "/DEMO/erpl/cases.json",
   "health": {
@@ -107,5 +107,13 @@
     "verification": "independent graph certificate or resource/estimability constraints",
     "unregistered": "no probability-based method selection; no qualitative numerical scores",
     "solver_control": "Same conventional algorithm on identical typed inputs without admission wrapper; no architecture superiority claim"
+  },
+  "paper_preflight": {
+    "method": "POST",
+    "path": "/benchmark/paper/preflight",
+    "body": {
+      "dossier": "ERPLP_RLOM_DOSSIER_1 object"
+    },
+    "scope": "Existing ERPL-P v1.3 structural preflight; no publication authorization"
   }
 }
